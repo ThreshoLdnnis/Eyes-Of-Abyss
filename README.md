@@ -1,4 +1,4 @@
-# 深渊之眸 · Eyes of Abyss
+# 深渊之眸 · Eyes of Abyss（巴洛克华丽风）
 
 ![深渊之眸首页，血红宋体与扇形陈列的三张巴洛克海报](docs/media/cover.webp)
 
